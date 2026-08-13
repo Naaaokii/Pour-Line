@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>88 mots pour Line ❤️</title>
+<meta name="theme-color" content="#f7edf0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<main id="app">
+  <section id="home" class="screen active">
+    <div class="hero">
+      <div class="tiny">UNE PETITE BOÎTE, AUTREMENT</div>
+      <h1>Pour Line <span>♥</span></h1>
+      <p class="lead">88 mots. 8 histoires.<br>Et tout ce que je n'ai pas toujours su dire.</p>
+      <p class="intro">Tu peux choisir ce dont tu as envie, ou me laisser choisir pour toi.</p>
+      <div class="home-actions">
+        <button class="primary" id="randomBtn">✦ Choisis pour moi</button>
+        <button class="secondary" id="categoriesBtn">Ouvrir les 8 catégories</button>
+        <button class="secondary" id="lettersBtn">✉ Les 8 grandes lettres</button>
+      </div>
+      <div class="counter">88 <span>petits et grands morceaux de moi</span></div>
+    </div>
+  </section>
+
+  <section id="categories" class="screen">
+    <button class="back" data-home>← Accueil</button>
+    <div class="section-head">
+      <div class="tiny">CHOISIS TON ENVIE</div>
+      <h2>Ouvre une catégorie</h2>
+      <p>Il n'y a aucun ordre. Prends simplement celle dont tu as envie maintenant.</p>
+    </div>
+    <div id="categoryGrid" class="category-grid"></div>
+  </section>
+
+  <section id="cards" class="screen">
+    <button class="back" data-categories>← Catégories</button>
+    <div class="section-head">
+      <div id="cardsKicker" class="tiny"></div>
+      <h2 id="cardsTitle"></h2>
+      <p id="cardsDesc"></p>
+    </div>
+    <div id="cardGrid" class="card-grid"></div>
+  </section>
+
+  <section id="cardView" class="screen">
+    <button class="back" id="backToCards">← Retour</button>
+    <div id="cardEnvelope" class="envelope-wrap">
+      <div class="envelope" id="envelope">
+        <div class="env-flap"></div>
+        <div class="env-body"></div>
+        <div class="seal">♥</div>
+        <div class="paper" id="paper"></div>
+      </div>
+    </div>
+    <div class="open-hint">Touche l'enveloppe pour l'ouvrir</div>
+    <div class="message-controls">
+      <button class="secondary small" id="prevCard">← Précédent</button>
+      <button class="secondary small" id="nextCard">Suivant →</button>
+    </div>
+  </section>
+
+  <section id="letters" class="screen">
+    <button class="back" data-home>← Accueil</button>
+    <div class="section-head">
+      <div class="tiny">LES GRANDES LETTRES</div>
+      <h2>Les 8 mots qui comptent autrement</h2>
+      <p>Pas d'aléatoire ici. Choisis la lettre que tu veux vraiment ouvrir.</p>
+    </div>
+    <div id="letterGrid" class="letter-grid"></div>
+  </section>
+
+  <section id="letterView" class="screen">
+    <button class="back" data-letters>← Les grandes lettres</button>
+    <div class="letter-stage" id="letterStage">
+      <div class="letter-envelope" id="letterEnvelope">
+        <div class="letter-back"></div>
+        <div class="letter-front">
+          <div class="wax">♥</div>
+        </div>
+      </div>
+      <div class="letter-sheet" id="letterSheet">
+        <div class="letter-inner">
+          <div class="tiny" id="letterKicker"></div>
+          <h2 id="letterTitle"></h2>
+          <div id="letterText"></div>
+        </div>
+      </div>
+    </div>
+    <div class="open-hint">Touche l'enveloppe pour découvrir la lettre</div>
+  </section>
+
+  <section id="randomView" class="screen">
+    <button class="back" data-home>← Accueil</button>
+    <div class="random-stage">
+      <div class="tiny">LE HASARD A CHOISI</div>
+      <div class="random-card" id="randomCard">
+        <div class="random-card-top"><span id="randomCategory"></span><span>♥</span></div>
+        <h2 id="randomTitle"></h2>
+        <p id="randomText"></p>
+        <button class="primary" id="anotherRandom">Encore un mot</button>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
